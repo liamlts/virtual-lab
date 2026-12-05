@@ -1,0 +1,4 @@
+ngspice 47, ngspice-47.tar.gz SHA-256 894e649651f1838a14095e5a5439e7d3aa63e87ede14d283173fda4fcdef675f
+emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 7.0.1 (ac0578743420bcbe9a4f77d0b6599c25f8d43702)
+wasm/build.sh git hash-object ffcbbf9f480abaea6f412e02f4d7bc6b735371d6
+wasm/strtod-errno.c git hash-object 8df484d0a0d2ec83100a571ca71fc8df81078e25
