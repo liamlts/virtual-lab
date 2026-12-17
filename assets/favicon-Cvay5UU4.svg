@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- The tab icon: a scope screen in the bench colour, with channel 1's yellow trace. -->
+  <rect x="0.5" y="0.5" width="31" height="31" rx="6.5" fill="#24272a" stroke="#4b5058" />
+  <path d="M4 16H28M16 5V27" stroke="#3d4249" stroke-width="1" />
+  <path d="M5 16C7.8 6.7 13.2 6.7 16 16S24.2 25.3 27 16" fill="none" stroke="#e8c800" stroke-width="2.6" stroke-linecap="round" />
+</svg>
